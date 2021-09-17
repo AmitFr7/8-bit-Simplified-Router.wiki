@@ -15,7 +15,6 @@ The router functionality consists of 2 phases:
 
 * Note that throughout both phases the Routing Table could be reset using the "reset" signal (which is an asynchronous active HIGH signal, and therefore will reset the table at any given time and will not be limited to constraints of the clock signal's period).
 
-Example for a Routing Table (the one that is used in the Verilog's implementation's test bench):
 
 **Project Files:** 
 

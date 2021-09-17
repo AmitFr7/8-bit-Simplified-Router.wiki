@@ -17,13 +17,9 @@ The router functionality consists of 2 phases:
 
 Example for a Routing Table (the one that is used in the Verilog's implementation's test bench):
 
-Address Port
-00101010 10
-11011100 00
-11111001 01
-00101001 01
-11000110 10
-11011011 11
-10010011 00
-10101010 10
+**Project Files:** 
+
+1. **Verilog HDL** - `router.sv` is the design's file and `router_TB.sv` is its test bench. `router_waveform.png` is a screenshot of the test bench waveform and `router_waveform_detailed` is another screenshot in which the shift registers' storage of the addresses and the ports columns are described throuout the simulation.
+ 
+2. **Logisim** - `8_bit_router.circ` and the additional png files are the images of the circuit's modules themselves: `encoder(1).png`, `encoder(2).png`, `encoder(3).png`, `addresses.png`, `ports.png`, `compare(8).png`, and `router.png`.
 
